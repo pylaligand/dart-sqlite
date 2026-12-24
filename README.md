@@ -1,6 +1,9 @@
 SQLite bindings for the Dart VM
 ============================================
 
+> [!WARNING]
+> This code is unmaintained. If you would like to take it over, create an Issue and tag @pylaligand.
+
 [![Build status](https://travis-ci.org/pylaligand/dart-sqlite.svg?branch=master)](https://travis-ci.org/pylaligand/dart-sqlite)
 
 
